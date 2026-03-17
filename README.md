@@ -207,4 +207,4 @@ Desenvolvido como um projeto de API financeira em Rails.
 ## 👤 Autor
 
 Erik Andrade  
-GitHub: https://github.com/seu-user
+GitHub: https://github.com/Er1kAndrade
