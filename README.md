@@ -30,7 +30,7 @@ Finance API é uma aplicação que permite aos usuários:
 
 1. **Clone o repositório**
 ```bash
-git clone <seu-repositorio>
+git clone https://github.com/Er1kAndrade/finance_api.git
 cd finance_api
 ```
 
