@@ -115,23 +115,6 @@ Resposta:
 - **GET** `/balance` - Obter saldo total
   - Headers: `Authorization: Bearer {token}`
 
-## 🧪 Testes
-
-Execute o suite de testes:
-```bash
-rails test
-```
-
-Para testes de controllers específicos:
-```bash
-rails test test/controllers/
-```
-
-Para testes de modelos:
-```bash
-rails test test/models/
-```
-
 ## 🐳 Docker
 
 ### Build da imagem
