@@ -171,28 +171,26 @@ O token é gerado durante o login e expira em 24 horas
 - **Brakeman**: Análise de segurança
 - **Rails Console**: Acesso interativo ao aplicativo
 
-## 📝 Deployment
+## 🧪 Testes
 
-### Com Kamal
+### Executar os testes
+
+Todos os testes:
 ```bash
-kamal setup
-kamal deploy
+rails test
 ```
 
-Consulte [Kamal Documentation](https://kamal-deploy.org) para mais informações.
-
-## 🐛 Troubleshooting
-
-**Erro: Database locked**
+Testes específicos de modelos:
 ```bash
-rm storage/development.sqlite3
-rails db:create db:migrate
+rails test test/models/
 ```
 
-**Erro: Port 3000 already in use**
+Testes específicos de controllers:
 ```bash
-rails s -p 3001
+rails test test/controllers/
 ```
+
+Os dados de exemplo estão definidos em `db/seeds.rb` e incluem usuários e transações de teste.
 
 ## 📄 Licença
 
